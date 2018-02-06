@@ -1,6 +1,8 @@
 # Activity tests
 **Test class**: quizTest.java
 
+![](https://imgur.com/a/OV8Zv)
+
 ***
 
 
